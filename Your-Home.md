@@ -1,1 +1,1 @@
-Your home is your space for all things crafting, gardening, and witching around.
+Your home is your space for all things crafting, gardening, and [witching around.](https://github.com/sundewstudios/Flora/wiki/Intro)
